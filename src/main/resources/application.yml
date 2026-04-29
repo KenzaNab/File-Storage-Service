@@ -1,0 +1,21 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: file-storage-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/storage_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+minio:
+  url: http://localhost:9000
+  access-key: minioadmin
+  secret-key: minioadmin
+  bucket: files
