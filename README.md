@@ -28,5 +28,4 @@ API: http://localhost:8080 · MinIO Console: http://localhost:9001 (minioadmin/m
 | GET | /api/files/user/{user} | Files by uploader |
 | DELETE | /api/files/{id} | Delete file |
 
-## License
-MIT — Kenza Nabaghi
+
